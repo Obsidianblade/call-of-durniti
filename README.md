@@ -4,7 +4,7 @@
 
 A made-up political mafia game, and Bangladesh's first browser-based tactical shooter. Five against five, one life per round, on streets that feel like home. It is free, and it is in Bangla and English.
 
-**[Play in the browser](https://callofdurniti.com)** &nbsp;·&nbsp; **[Download for Windows](https://play.callofdurniti.com/download/CallOfDurniti-Windows.exe)** &nbsp;·&nbsp; **[Download for Mac](https://play.callofdurniti.com/download/CallOfDurniti-Mac.dmg)** &nbsp;·&nbsp; **[Download for Linux](https://play.callofdurniti.com/download/CallOfDurniti-Linux.deb)** &nbsp;·&nbsp; **[Android test version](https://play.callofdurniti.com/download/CallOfDurniti.apk)**
+**[Play in the browser](https://callofdurniti.com)** &nbsp;·&nbsp; **[Download for Windows](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Windows.exe)** &nbsp;·&nbsp; **[Download for Mac](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Mac.dmg)** &nbsp;·&nbsp; **[Download for Linux](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Linux.deb)** &nbsp;·&nbsp; **[Download for Android (test version)](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti.apk)**
 
 <table>
   <tr>
@@ -13,11 +13,11 @@ A made-up political mafia game, and Bangladesh's first browser-based tactical sh
   </tr>
   <tr>
     <td><img src="images/rongpotti.jpg" alt="A narrow old-town street with paint shops"><br><sub>Rongpotti, an old-town bazaar of paint shops</sub></td>
-    <td><img src="images/metro-junction.jpg" alt="A plaza under a metro line with a snack cart"><br><sub>Metro Junction, the biggest map</sub></td>
+    <td><img src="images/kendrapur.jpg" alt="A wide street with colourful houses, balconies and shops"><br><sub>Kendrapur, a neighbourhood around a polling centre</sub></td>
   </tr>
   <tr>
     <td><img src="images/buy-screen.jpg" alt="The buy screen with weapons, armour and abilities"><br><sub>The buy phase before every round</sub></td>
-    <td><img src="images/clan.jpg" alt="A clan of five around a table"><br><sub>Clans of five, with their own crest</sub></td>
+    <td><img src="images/clan.jpg" alt="A clan around a table"><br><sub>Clans with a crest of their own</sub></td>
   </tr>
 </table>
 
@@ -25,14 +25,14 @@ A made-up political mafia game, and Bangladesh's first browser-based tactical sh
 
 | | You need | Size |
 | :-- | :-- | :-- |
-| [**Windows**](https://play.callofdurniti.com/download/CallOfDurniti-Windows.exe) | Windows 10 or 11, 64-bit | 113 MB |
-| [**Mac**](https://play.callofdurniti.com/download/CallOfDurniti-Mac.dmg) | macOS 13 or newer, Apple or Intel chip | 222 MB |
-| [**Linux (.deb)**](https://play.callofdurniti.com/download/CallOfDurniti-Linux.deb) | Ubuntu, Mint or Debian, 64-bit | 151 MB |
-| [**Linux (AppImage)**](https://play.callofdurniti.com/download/CallOfDurniti-Linux.AppImage) | Fedora, Arch and others, 64-bit | 165 MB |
-| [**Android (test)**](https://play.callofdurniti.com/download/CallOfDurniti.apk) | An Android phone or tablet | 76 MB |
+| [**Windows**](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Windows.exe) | Windows 10 or 11, 64-bit | 113 MB |
+| [**Mac**](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Mac.dmg) | macOS 13 or newer, Apple or Intel chip | 222 MB |
+| [**Linux (.deb)**](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Linux.deb) | Ubuntu, Mint or Debian, 64-bit | 151 MB |
+| [**Linux (AppImage)**](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Linux.AppImage) | Fedora, Arch and others, 64-bit | 165 MB |
+| [**Android (test)**](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti.apk) | An Android phone or tablet | 76 MB |
 | [**Browser**](https://callofdurniti.com) | A computer, an Android phone or an iPhone | Nothing to install |
 
-The apps are the same game as in the browser, with the same account and the same matches. They always open the newest version. You need the internet to play.
+The apps are the same game as in the browser, with the same account and the same matches. They always open the newest version, so there is nothing to update by hand. You need the internet to play. Checksums for every file are on the [release page](https://github.com/Obsidianblade/call-of-durniti/releases/latest).
 
 **First start on Windows.** If a blue warning appears, press *More info*, then *Run anyway*.
 
@@ -50,12 +50,13 @@ Attackers plant a vote-rigging machine at one of two polling centres. Defenders 
 
 | Mode | What happens |
 | :-- | :-- |
-| **Vote Heist** | Five against five on four maps, competitive or casual |
-| **Mayhem** | Melee only. No guns, no shop, back in three seconds |
-| **Loot Rush** | Three crews, one yard full of loot, then the siren. Good for playing solo |
-| **Street Takeover** | Run a crew at a fictional Dhaka junction and hold out against the riot squad |
+| **Vote Heist** | The main mode. Five against five or three against three on four maps, competitive or casual |
+| **Mayhem** | Melee only. No guns, no shop, and you are back in three seconds |
+| **Loot Rush** | Solo. Three crews, one yard full of loot, then the siren |
+| **Street Takeover** | Solo. Run a crew at a made-up Dhaka junction and hold out against the riot squad |
+| **Training Ground** | Solo. Practise your aim, with every gun free |
 
-You can play with friends and voice chat, climb the ranks, start a clan and call another clan to war. A free pass ends with a gun skin, which changes the looks and never the damage.
+You can play with friends and voice chat, climb the ranks, start a clan of up to ten and call another clan to war. A free pass ends with a gun skin, which changes the looks and never the damage.
 
 [How to play](https://play.callofdurniti.com/en/how-to-play/) &nbsp;·&nbsp; [Weapons](https://play.callofdurniti.com/en/weapons/) &nbsp;·&nbsp; [Maps and modes](https://play.callofdurniti.com/en/maps/) &nbsp;·&nbsp; [Updates](https://play.callofdurniti.com/en/updates/)
 
