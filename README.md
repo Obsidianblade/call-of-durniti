@@ -4,7 +4,7 @@
 
 A made-up political mafia game, and Bangladesh's first browser-based tactical shooter. Five against five, one life per round, on streets that feel like home. It is free, and it is in Bangla and English.
 
-**[Play in the browser](https://callofdurniti.com)** &nbsp;·&nbsp; **[Download for Windows](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Windows.exe)** &nbsp;·&nbsp; **[Download for Mac](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Mac.dmg)** &nbsp;·&nbsp; **[Download for Linux](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Linux.deb)** &nbsp;·&nbsp; **[Download for Android (test version)](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti.apk)**
+**[Play in the browser](https://callofdurniti.com)** &nbsp;·&nbsp; **[Download for Windows](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Windows.exe)** &nbsp;·&nbsp; **[Download for Mac](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Mac.dmg)** &nbsp;·&nbsp; **[Download for Linux](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Linux.deb)**
 
 <table>
   <tr>
@@ -29,7 +29,6 @@ A made-up political mafia game, and Bangladesh's first browser-based tactical sh
 | [**Mac**](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Mac.dmg) | macOS 13 or newer, Apple or Intel chip | 222 MB |
 | [**Linux (.deb)**](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Linux.deb) | Ubuntu, Mint or Debian, 64-bit | 151 MB |
 | [**Linux (AppImage)**](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti-Linux.AppImage) | Fedora, Arch and others, 64-bit | 165 MB |
-| [**Android (test)**](https://github.com/Obsidianblade/call-of-durniti/releases/latest/download/CallOfDurniti.apk) | An Android phone or tablet | 76 MB |
 | [**Browser**](https://callofdurniti.com) | A computer, an Android phone or an iPhone | Nothing to install |
 
 The apps are the same game as in the browser, with the same account and the same matches. They always open the newest version, so there is nothing to update by hand. You need the internet to play. Checksums for every file are on the [release page](https://github.com/Obsidianblade/call-of-durniti/releases/latest).
@@ -39,8 +38,6 @@ The apps are the same game as in the browser, with the same account and the same
 **First start on Mac.** Drag the app to *Applications* and open it once. Press *Done* in the warning, then go to *System Settings → Privacy & Security* and press *Open Anyway*.
 
 **First start on Linux.** On Ubuntu, Mint and Debian open the .deb file and press *Install*, or type `sudo apt install ./CallOfDurniti-Linux.deb` in the folder with the file. On other systems allow the AppImage to run as a program (right-click, *Properties*), then double-click it. This is the first Linux version, so tell us if something goes wrong.
-
-**First start on Android.** Open the file and allow your browser to install apps when the phone asks.
 
 The warnings appear because the Windows and Mac apps are not registered with Microsoft or Apple yet.
 
