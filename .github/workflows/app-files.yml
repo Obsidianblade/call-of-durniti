@@ -25,7 +25,6 @@ jobs:
           bba03c6bdf0d0f655e096ef9cf4416b9e3cb86ac2dfb6183a568292d8b34434a  CallOfDurniti-Mac.dmg
           42d98901283d6a712d47cff47d17a87641faef1b004b6b8baee7f708757f312f  CallOfDurniti-Linux.deb
           1801c07692f44a4787e5e37ec2a14af9d5ff0f3b99be31b360fddb1f086365dd  CallOfDurniti-Linux.AppImage
-          153f19c1a076c5936a55670b772842f3a2edb4b5a3e5eac54f4b91c314421eb5  CallOfDurniti.apk
           END
           for file in $(awk '{print $2}' sums.txt); do
             curl --fail --silent --show-error --retry 3 --limit-rate 8M --output "$file" "https://play.callofdurniti.com/download/$file"
